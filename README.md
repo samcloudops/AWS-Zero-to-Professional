@@ -53,4 +53,42 @@ From Zero Cloud Knowledge to Professional AWS Infrastructure
 
 LEARN • EXPLORE • BUILD • SIMULATE • MASTER
 
-""AWS Learning" 
+
+
+
+☁️ AWS Cloud Operations & Architecture Lab Enterprise Simulator V2.0 | Interactive AWS Learning Environment 
+
+Welcome to my AWS Cloud Operations & Architecture Lab, an interactive educational simulator designed to help beginners understand AWS services, cloud infrastructure, and CloudOps fundamentals through practical simulations.
+
+🚀 LAUNCH LIVE DEMO
+
+🌐 Project Overview 
+
+This project provides an interactive learning environment covering 32 interconnected simulated AWS services.
+
+📚 Learning Modules AWS Cloud Fundamentals Compute Services – EC2, Lambda Storage Services – S3 and EBS Networking – VPC, Route 53, CloudFront Security – IAM Database – RDS, DynamoDB Monitoring – CloudWatch, CloudTrail Cloud Operations & Architecture Simulated CloudShell environment Learning Roadmap and Practice Scenarios 🎯 Learning Objectives Understand essential AWS services and their purposes. Explore cloud infrastructure concepts. Learn basic AWS architecture and service relationships. Develop foundational CloudOps knowledge. Practise using an interactive simulated environment. 🛠️ Technology HTML5 CSS3 JavaScript 🚀 Access the Lab 
+
+Live Demo:
+https://samcloudops.github.io/AWS-Zero-to-Professional/aws-cloud-ops-lab/
+
+Repository:
+https://github.com/samcloudops/AWS-Zero-to-Professional
+
+⚠️ Important Disclaimer 
+
+This is an independent educational simulation project. It is not an official AWS product and does not connect to or provision real AWS resources.
+
+All cloud resources, commands, and operational activities are simulated. No AWS account or AWS billing is required to explore the simulator.
+
+👨‍💻 Developer 
+
+Samarth Kharose
+
+GitHub: @samcloudops
+
+Portfolio: https://samcloudops.github.io/
+
+⭐ Built for learning, exploration, and developing foundational cloud computing knowledge.
+
+Learn • Explore • Build • Grow
+
